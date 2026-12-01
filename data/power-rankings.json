@@ -1,9 +1,9 @@
 {
   "league": "Stumblin Bumblin & Fumblin",
   "season": "2026",
-  "week": 11,
+  "week": 12,
   "mode": "in-season",
-  "generated_at": "2026-11-24T23:52:20.380823+00:00",
+  "generated_at": "2026-12-01T23:19:46.018493+00:00",
   "teams": [
     {
       "rank": 1,
@@ -11,29 +11,29 @@
       "team": "Kirkumcised Penix",
       "owner": "stickyyye",
       "power_score": 93,
-      "championship_odds": "+300",
-      "implied_probability": 24.4,
-      "reason": "League-best 15-7 record, strong recent 166.96 score, and a balanced core led by Daniels, Lamb, Cook, Henry, Flowers, and Kelce."
+      "championship_odds": "+325",
+      "implied_probability": 22.9,
+      "reason": "League-best 17-7 record, strong scoring, and 166.2 this week complement a deep lineup led by Jayden Daniels, CeeDee Lamb, and James Cook."
     },
     {
       "rank": 2,
-      "roster_id": 6,
-      "team": "alexvandeusen",
-      "owner": "alexvandeusen",
-      "power_score": 90,
-      "championship_odds": "+375",
-      "implied_probability": 20.6,
-      "reason": "A 15-7 record and 1,605.12 points pair with excellent depth, though Bowers and Brown being out slightly lowers the outlook."
-    },
-    {
-      "rank": 3,
       "roster_id": 2,
       "team": "OguguaAnunoby",
       "owner": "OguguaAnunoby",
-      "power_score": 87,
-      "championship_odds": "+475",
-      "implied_probability": 17.5,
-      "reason": "League-leading 1,623.84 points and a 14-8 record carry weight, but multiple out players weaken the otherwise strong Gibbs-led roster."
+      "power_score": 91,
+      "championship_odds": "+400",
+      "implied_probability": 20.5,
+      "reason": "League-leading points and 171.06 this week support a 16-8 record, though Josh Jacobs and Kenneth Walker are currently out."
+    },
+    {
+      "rank": 3,
+      "roster_id": 6,
+      "team": "alexvandeusen",
+      "owner": "alexvandeusen",
+      "power_score": 89,
+      "championship_odds": "+450",
+      "implied_probability": 18.3,
+      "reason": "A 16-8 record, second-highest points total, and 164.92 this week pair with excellent depth despite Brock Bowers and A.J. Brown being unavailable."
     },
     {
       "rank": 4,
@@ -41,69 +41,69 @@
       "team": "RoCknCoCk Crashouts ",
       "owner": "oehler56",
       "power_score": 84,
-      "championship_odds": "+575",
-      "implied_probability": 14.8,
-      "reason": "A 14-8 record, 145.4 current-week points, and stars McCaffrey, St. Brown, and Nabers create a strong, balanced championship case."
+      "championship_odds": "+625",
+      "implied_probability": 13.9,
+      "reason": "The 15-9 record and balanced core of Christian McCaffrey, Amon-Ra St. Brown, Malik Nabers, and Dak Prescott sustain a strong outlook."
     },
     {
       "rank": 5,
       "roster_id": 3,
       "team": "Secret service chat",
       "owner": "Towny7062",
-      "power_score": 75,
+      "power_score": 76,
       "championship_odds": "+1025",
-      "implied_probability": 9.0,
-      "reason": "Strong 1,565.38 scoring and a winning record remain encouraging, but Puka Nacua and Davante Adams on IR limit the current ceiling."
+      "implied_probability": 8.9,
+      "reason": "Solid scoring and a 13-11 record keep this team competitive, but Puka Nacua's IR status and multiple unavailable starters limit its ceiling."
     },
     {
       "rank": 6,
-      "roster_id": 1,
-      "team": "Chase\u2019n Skattehoes",
-      "owner": "brizzzyy",
-      "power_score": 69,
-      "championship_odds": "+1450",
-      "implied_probability": 6.4,
-      "reason": "Bijan Robinson and Ja'Marr Chase provide elite upside, while a .500 record, middling total scoring, and limited proven depth cap the outlook."
-    },
-    {
-      "rank": 7,
       "roster_id": 9,
       "team": "I didnt hear no bell",
       "owner": "4Anthony2",
-      "power_score": 65,
-      "championship_odds": "+1850",
-      "implied_probability": 5.1,
-      "reason": "Mahomes, Chase Brown, Olave, and Smith support a competitive roster, but the .500 record and 1,424.44 points leave limited margin."
+      "power_score": 74,
+      "championship_odds": "+1150",
+      "implied_probability": 8.0,
+      "reason": "A league-high 177.56 this week adds momentum to a 13-11 team featuring Patrick Mahomes, Chris Olave, Chase Brown, and strong tight-end depth."
+    },
+    {
+      "rank": 7,
+      "roster_id": 1,
+      "team": "Chase\u2019n Skattehoes",
+      "owner": "brizzzyy",
+      "power_score": 68,
+      "championship_odds": "+1650",
+      "implied_probability": 5.7,
+      "reason": "Bijan Robinson and Ja'Marr Chase provide elite foundations, but the 11-13 record, middling scoring, and several questionable or unavailable players reduce confidence."
     },
     {
       "rank": 8,
-      "roster_id": 10,
-      "team": "arupert12",
-      "owner": "arupert12",
-      "power_score": 61,
-      "championship_odds": "+2325",
-      "implied_probability": 4.1,
-      "reason": "Allen, Jefferson, Taylor, and Higgins form an elite core, but an 8-14 record and modest recent 109.66 score weigh heavily."
-    },
-    {
-      "rank": 9,
       "roster_id": 5,
       "team": "Chef Boyardee",
       "owner": "Valk474",
-      "power_score": 51,
-      "championship_odds": "+4125",
-      "implied_probability": 2.4,
-      "reason": "Barkley, Wilson, Pickens, and Warren provide talent, but a 7-15 record and several questionable running backs create substantial uncertainty."
+      "power_score": 57,
+      "championship_odds": "+3125",
+      "implied_probability": 3.1,
+      "reason": "Saquon Barkley, Kyren Williams, and a deep receiving group offer upside, but the 7-17 record and below-average scoring remain significant obstacles."
+    },
+    {
+      "rank": 9,
+      "roster_id": 10,
+      "team": "arupert12",
+      "owner": "arupert12",
+      "power_score": 52,
+      "championship_odds": "+4175",
+      "implied_probability": 2.3,
+      "reason": "Josh Allen, Justin Jefferson, and Jonathan Taylor create substantial talent, but an 8-16 record, low scoring, and a 103.24 current week weigh heavily."
     },
     {
       "rank": 10,
       "roster_id": 7,
       "team": "Pukakke",
       "owner": "shmeems",
-      "power_score": 29,
-      "championship_odds": "+9900",
-      "implied_probability": 0.7,
-      "reason": "Jeanty, Irving, Rice, Egbuka, and LaPorta offer upside, but the 3-19 record and league-low 1,211.2 points dominate the evaluation."
+      "power_score": 43,
+      "championship_odds": "+6925",
+      "implied_probability": 1.4,
+      "reason": "A 151.14 current week and promising skill talent show upside, but the 4-20 record and league-low points total make the championship path difficult."
     }
   ]
 }
