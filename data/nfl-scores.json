@@ -1,356 +1,312 @@
 {
-  "week": 12,
-  "updatedAt": "2026-12-01T05:56:03.594Z",
+  "week": 13,
+  "updatedAt": "2026-12-02T22:02:23.600Z",
   "games": [
     {
-      "id": "401873079",
-      "status": "final",
-      "detail": "Final",
-      "network": "Netflix",
-      "startTime": "2026-11-26T01:00Z",
+      "id": "401873096",
+      "status": "scheduled",
+      "detail": "12/3 - 8:15 PM EST",
+      "network": "Prime Video",
+      "startTime": "2026-12-04T01:15Z",
       "away": {
-        "name": "Green Bay Packers",
-        "abbr": "GB",
-        "record": "6-5",
-        "score": 13,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
+        "name": "Kansas City Chiefs",
+        "abbr": "KC",
+        "record": "8-3",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
       },
       "home": {
         "name": "Los Angeles Rams",
         "abbr": "LAR",
         "record": "7-4",
-        "score": 26,
+        "score": 0,
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
       },
       "note": ""
     },
     {
-      "id": "401873081",
-      "status": "final",
-      "detail": "Final",
+      "id": "401873098",
+      "status": "scheduled",
+      "detail": "12/6 - 1:00 PM EST",
       "network": "CBS",
-      "startTime": "2026-11-26T18:00Z",
+      "startTime": "2026-12-06T18:00Z",
       "away": {
-        "name": "Chicago Bears",
-        "abbr": "CHI",
-        "record": "9-2",
-        "score": 39,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
-      },
-      "home": {
         "name": "Detroit Lions",
         "abbr": "DET",
         "record": "8-3",
-        "score": 35,
+        "score": 0,
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
       },
-      "note": ""
-    },
-    {
-      "id": "401873080",
-      "status": "final",
-      "detail": "Final",
-      "network": "Fox",
-      "startTime": "2026-11-26T21:30Z",
-      "away": {
-        "name": "Philadelphia Eagles",
-        "abbr": "PHI",
-        "record": "4-7",
-        "score": 39,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
-      },
       "home": {
-        "name": "Dallas Cowboys",
-        "abbr": "DAL",
-        "record": "5-7",
-        "score": 38,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
-      },
-      "note": ""
-    },
-    {
-      "id": "401873082",
-      "status": "final",
-      "detail": "Final",
-      "network": "NBC",
-      "startTime": "2026-11-27T01:20Z",
-      "away": {
-        "name": "Kansas City Chiefs",
-        "abbr": "KC",
-        "record": "8-3",
-        "score": 10,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
-      },
-      "home": {
-        "name": "Buffalo Bills",
-        "abbr": "BUF",
-        "record": "10-1",
-        "score": 13,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
-      },
-      "note": ""
-    },
-    {
-      "id": "401873083",
-      "status": "final",
-      "detail": "Final",
-      "network": "Prime Video",
-      "startTime": "2026-11-27T20:00Z",
-      "away": {
-        "name": "Denver Broncos",
-        "abbr": "DEN",
-        "record": "8-3",
-        "score": 5,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
-      },
-      "home": {
-        "name": "Pittsburgh Steelers",
-        "abbr": "PIT",
-        "record": "7-4",
-        "score": 27,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
-      },
-      "note": ""
-    },
-    {
-      "id": "401873087",
-      "status": "final",
-      "detail": "Final",
-      "network": "CBS",
-      "startTime": "2026-11-29T18:00Z",
-      "away": {
-        "name": "New Orleans Saints",
-        "abbr": "NO",
-        "record": "3-8",
-        "score": 9,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
-      },
-      "home": {
-        "name": "Cincinnati Bengals",
-        "abbr": "CIN",
-        "record": "8-3",
-        "score": 19,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
-      },
-      "note": ""
-    },
-    {
-      "id": "401873088",
-      "status": "final",
-      "detail": "Final",
-      "network": "Fox",
-      "startTime": "2026-11-29T18:00Z",
-      "away": {
-        "name": "New York Giants",
-        "abbr": "NYG",
-        "record": "7-3-1",
-        "score": 34,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
-      },
-      "home": {
-        "name": "Indianapolis Colts",
-        "abbr": "IND",
-        "record": "3-9",
-        "score": 30,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
-      },
-      "note": ""
-    },
-    {
-      "id": "401873089",
-      "status": "final",
-      "detail": "Final",
-      "network": "CBS",
-      "startTime": "2026-11-29T18:00Z",
-      "away": {
-        "name": "New York Jets",
-        "abbr": "NYJ",
-        "record": "4-8",
-        "score": 23,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
-      },
-      "home": {
-        "name": "Miami Dolphins",
-        "abbr": "MIA",
-        "record": "1-10",
-        "score": 12,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
-      },
-      "note": ""
-    },
-    {
-      "id": "401873084",
-      "status": "final",
-      "detail": "Final",
-      "network": "Fox",
-      "startTime": "2026-11-29T18:00Z",
-      "away": {
         "name": "Atlanta Falcons",
         "abbr": "ATL",
         "record": "3-8",
-        "score": 14,
+        "score": 0,
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
-      },
-      "home": {
-        "name": "Minnesota Vikings",
-        "abbr": "MIN",
-        "record": "8-3",
-        "score": 28,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
       },
       "note": ""
     },
     {
-      "id": "401873090",
-      "status": "final",
-      "detail": "Final",
+      "id": "401873100",
+      "status": "scheduled",
+      "detail": "12/6 - 1:00 PM EST",
       "network": "Fox",
-      "startTime": "2026-11-29T18:00Z",
+      "startTime": "2026-12-06T18:00Z",
       "away": {
-        "name": "Tennessee Titans",
-        "abbr": "TEN",
-        "record": "1-10",
-        "score": 20,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
-      },
-      "home": {
         "name": "Jacksonville Jaguars",
         "abbr": "JAX",
         "record": "8-3",
-        "score": 37,
+        "score": 0,
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
       },
+      "home": {
+        "name": "Chicago Bears",
+        "abbr": "CHI",
+        "record": "9-2",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
+      },
       "note": ""
     },
     {
-      "id": "401873085",
-      "status": "final",
-      "detail": "Final/OT",
+      "id": "401873097",
+      "status": "scheduled",
+      "detail": "12/6 - 1:00 PM EST",
       "network": "CBS",
-      "startTime": "2026-11-29T18:00Z",
+      "startTime": "2026-12-06T18:00Z",
       "away": {
-        "name": "Baltimore Ravens",
-        "abbr": "BAL",
-        "record": "4-8",
-        "score": 23,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
-      },
-      "home": {
-        "name": "Houston Texans",
-        "abbr": "HOU",
-        "record": "5-6",
-        "score": 26,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
-      },
-      "note": ""
-    },
-    {
-      "id": "401873093",
-      "status": "final",
-      "detail": "Final",
-      "network": "CBS",
-      "startTime": "2026-11-29T21:05Z",
-      "away": {
-        "name": "New England Patriots",
-        "abbr": "NE",
-        "record": "6-5",
-        "score": 35,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
-      },
-      "home": {
-        "name": "Los Angeles Chargers",
-        "abbr": "LAC",
-        "record": "1-10",
-        "score": 10,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
-      },
-      "note": ""
-    },
-    {
-      "id": "401873092",
-      "status": "final",
-      "detail": "Final",
-      "network": "Fox",
-      "startTime": "2026-11-29T21:25Z",
-      "away": {
-        "name": "Washington Commanders",
-        "abbr": "WSH",
-        "record": "5-5-1",
-        "score": 27,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
-      },
-      "home": {
-        "name": "Arizona Cardinals",
-        "abbr": "ARI",
-        "record": "3-9",
-        "score": 17,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
-      },
-      "note": ""
-    },
-    {
-      "id": "401873091",
-      "status": "final",
-      "detail": "Final",
-      "network": "Fox",
-      "startTime": "2026-11-29T21:25Z",
-      "away": {
-        "name": "Seattle Seahawks",
-        "abbr": "SEA",
-        "record": "6-5",
-        "score": 17,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
-      },
-      "home": {
-        "name": "San Francisco 49ers",
-        "abbr": "SF",
-        "record": "10-1",
-        "score": 20,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
-      },
-      "note": ""
-    },
-    {
-      "id": "401873086",
-      "status": "final",
-      "detail": "Final",
-      "network": "NBC",
-      "startTime": "2026-11-30T01:20Z",
-      "away": {
-        "name": "Las Vegas Raiders",
-        "abbr": "LV",
-        "record": "5-7",
-        "score": 16,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
+        "name": "Cincinnati Bengals",
+        "abbr": "CIN",
+        "record": "8-3",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
       },
       "home": {
         "name": "Cleveland Browns",
         "abbr": "CLE",
         "record": "6-5",
-        "score": 13,
+        "score": 0,
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
       },
       "note": ""
     },
     {
-      "id": "401873094",
-      "status": "final",
-      "detail": "Final",
-      "network": "ESPN",
-      "startTime": "2026-12-01T01:15Z",
+      "id": "401873102",
+      "status": "scheduled",
+      "detail": "12/6 - 1:00 PM EST",
+      "network": "CBS",
+      "startTime": "2026-12-06T18:00Z",
       "away": {
-        "name": "Carolina Panthers",
-        "abbr": "CAR",
+        "name": "Washington Commanders",
+        "abbr": "WSH",
+        "record": "5-5-1",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
+      },
+      "home": {
+        "name": "Tennessee Titans",
+        "abbr": "TEN",
+        "record": "1-10",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401873099",
+      "status": "scheduled",
+      "detail": "12/6 - 1:00 PM EST",
+      "network": "Fox",
+      "startTime": "2026-12-06T18:00Z",
+      "away": {
+        "name": "Green Bay Packers",
+        "abbr": "GB",
         "record": "6-5",
-        "score": 38,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
+      },
+      "home": {
+        "name": "New Orleans Saints",
+        "abbr": "NO",
+        "record": "3-8",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401873095",
+      "status": "scheduled",
+      "detail": "12/6 - 1:00 PM EST",
+      "network": "Fox",
+      "startTime": "2026-12-06T18:00Z",
+      "away": {
+        "name": "San Francisco 49ers",
+        "abbr": "SF",
+        "record": "10-1",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
+      },
+      "home": {
+        "name": "New York Giants",
+        "abbr": "NYG",
+        "record": "7-3-1",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401873101",
+      "status": "scheduled",
+      "detail": "12/6 - 1:00 PM EST",
+      "network": "CBS",
+      "startTime": "2026-12-06T18:00Z",
+      "away": {
+        "name": "Los Angeles Chargers",
+        "abbr": "LAC",
+        "record": "1-10",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
       },
       "home": {
         "name": "Tampa Bay Buccaneers",
         "abbr": "TB",
         "record": "3-8",
-        "score": 20,
+        "score": 0,
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401873103",
+      "status": "scheduled",
+      "detail": "12/6 - 4:05 PM EST",
+      "network": "Fox",
+      "startTime": "2026-12-06T21:05Z",
+      "away": {
+        "name": "Miami Dolphins",
+        "abbr": "MIA",
+        "record": "1-10",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
+      },
+      "home": {
+        "name": "Denver Broncos",
+        "abbr": "DEN",
+        "record": "8-3",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401873104",
+      "status": "scheduled",
+      "detail": "12/6 - 4:05 PM EST",
+      "network": "Fox",
+      "startTime": "2026-12-06T21:05Z",
+      "away": {
+        "name": "Philadelphia Eagles",
+        "abbr": "PHI",
+        "record": "4-7",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+      },
+      "home": {
+        "name": "Arizona Cardinals",
+        "abbr": "ARI",
+        "record": "3-9",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401873106",
+      "status": "scheduled",
+      "detail": "12/6 - 4:25 PM EST",
+      "network": "CBS",
+      "startTime": "2026-12-06T21:25Z",
+      "away": {
+        "name": "Carolina Panthers",
+        "abbr": "CAR",
+        "record": "6-5",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
+      },
+      "home": {
+        "name": "Minnesota Vikings",
+        "abbr": "MIN",
+        "record": "8-3",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401873105",
+      "status": "scheduled",
+      "detail": "12/6 - 4:25 PM EST",
+      "network": "CBS",
+      "startTime": "2026-12-06T21:25Z",
+      "away": {
+        "name": "Buffalo Bills",
+        "abbr": "BUF",
+        "record": "10-1",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
+      },
+      "home": {
+        "name": "New England Patriots",
+        "abbr": "NE",
+        "record": "6-5",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401873107",
+      "status": "scheduled",
+      "detail": "12/6 - 8:20 PM EST",
+      "network": "NBC",
+      "startTime": "2026-12-07T01:20Z",
+      "away": {
+        "name": "Houston Texans",
+        "abbr": "HOU",
+        "record": "5-6",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
+      },
+      "home": {
+        "name": "Pittsburgh Steelers",
+        "abbr": "PIT",
+        "record": "7-4",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401873108",
+      "status": "scheduled",
+      "detail": "12/7 - 8:15 PM EST",
+      "network": "ESPN",
+      "startTime": "2026-12-08T01:15Z",
+      "away": {
+        "name": "Dallas Cowboys",
+        "abbr": "DAL",
+        "record": "5-7",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
+      },
+      "home": {
+        "name": "Seattle Seahawks",
+        "abbr": "SEA",
+        "record": "6-5",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
       },
       "note": ""
     }
