@@ -1,25 +1,25 @@
 {
   "week": 15,
-  "updatedAt": "2026-12-19T07:48:45.902Z",
+  "updatedAt": "2026-12-19T23:29:35.975Z",
   "games": [
     {
       "id": "401873125",
-      "status": "scheduled",
-      "detail": "12/19 - 5:00 PM EST",
+      "status": "live",
+      "detail": "13:50 - 3rd",
       "network": "Fox",
       "startTime": "2026-12-19T22:00Z",
       "away": {
         "name": "Seattle Seahawks",
         "abbr": "SEA",
         "record": "8-5",
-        "score": 0,
+        "score": 6,
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
       },
       "home": {
         "name": "Philadelphia Eagles",
         "abbr": "PHI",
         "record": "4-9",
-        "score": 0,
+        "score": 10,
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
       },
       "note": ""
