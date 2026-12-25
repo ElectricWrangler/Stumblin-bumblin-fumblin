@@ -1,48 +1,48 @@
 {
   "week": 16,
-  "updatedAt": "2026-12-25T20:08:58.938Z",
+  "updatedAt": "2026-12-25T23:55:15.305Z",
   "games": [
     {
-      "id": "401873141",
-      "status": "live",
-      "detail": "2:06 - 3rd",
-      "network": "Netflix",
-      "startTime": "2026-12-25T18:00Z",
-      "away": {
-        "name": "Green Bay Packers",
-        "abbr": "GB",
-        "record": "8-6",
-        "score": 10,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
-      },
-      "home": {
-        "name": "Chicago Bears",
-        "abbr": "CHI",
-        "record": "11-3",
-        "score": 14,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
-      },
-      "note": ""
-    },
-    {
       "id": "401873142",
-      "status": "scheduled",
-      "detail": "12/25 - 4:30 PM EST",
+      "status": "live",
+      "detail": "12:58 - 4th",
       "network": "Netflix",
       "startTime": "2026-12-25T21:30Z",
       "away": {
         "name": "Buffalo Bills",
         "abbr": "BUF",
         "record": "12-2",
-        "score": 0,
+        "score": 10,
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
       },
       "home": {
         "name": "Denver Broncos",
         "abbr": "DEN",
         "record": "11-3",
-        "score": 0,
+        "score": 9,
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401873141",
+      "status": "final",
+      "detail": "Final",
+      "network": "Netflix",
+      "startTime": "2026-12-25T18:00Z",
+      "away": {
+        "name": "Green Bay Packers",
+        "abbr": "GB",
+        "record": "8-7",
+        "score": 19,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
+      },
+      "home": {
+        "name": "Chicago Bears",
+        "abbr": "CHI",
+        "record": "12-3",
+        "score": 21,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
       },
       "note": ""
     },
