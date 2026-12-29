@@ -1,29 +1,29 @@
 {
   "league": "Stumblin Bumblin & Fumblin",
   "season": "2026",
-  "week": 15,
+  "week": 16,
   "mode": "in-season",
-  "generated_at": "2026-12-22T20:50:04.645981+00:00",
+  "generated_at": "2026-12-29T21:48:45.235305+00:00",
   "teams": [
     {
       "rank": 1,
-      "roster_id": 2,
-      "team": "OguguaAnunoby",
-      "owner": "OguguaAnunoby",
-      "power_score": 94,
-      "championship_odds": "+300",
-      "implied_probability": 25.4,
-      "reason": "League-best scoring and a 202.1-point current week complement an 18-10 record, though multiple unavailable starters create risk."
-    },
-    {
-      "rank": 2,
       "roster_id": 4,
       "team": "Kirkumcised Penix",
       "owner": "stickyyye",
-      "power_score": 92,
-      "championship_odds": "+350",
-      "implied_probability": 22.7,
-      "reason": "The league-best 21-7 record, strong scoring, and a balanced Lamb-Henry-Cook core outweigh a quieter current week."
+      "power_score": 94,
+      "championship_odds": "+325",
+      "implied_probability": 23.9,
+      "reason": "League-best 21-7 record, strong season scoring and a balanced core outweigh this week's disappointing 76.34 points."
+    },
+    {
+      "rank": 2,
+      "roster_id": 2,
+      "team": "OguguaAnunoby",
+      "owner": "OguguaAnunoby",
+      "power_score": 91,
+      "championship_odds": "+400",
+      "implied_probability": 20.2,
+      "reason": "League-leading 2091.48 points with an 18-10 record and excellent Gibbs-Jacobs-Walker depth, though several receivers are unavailable."
     },
     {
       "rank": 3,
@@ -31,79 +31,79 @@
       "team": "alexvandeusen",
       "owner": "alexvandeusen",
       "power_score": 88,
-      "championship_odds": "+450",
-      "implied_probability": 18.2,
-      "reason": "A 19-9 record and second-ranked scoring support a strong outlook, with excellent tight ends and deep skill-position options despite the slow current week."
+      "championship_odds": "+475",
+      "implied_probability": 17.1,
+      "reason": "A 19-9 record and 2039.70 points pair with strong running backs, Nico Collins, Brock Bowers and Trey McBride."
     },
     {
       "rank": 4,
       "roster_id": 8,
       "team": "RoCknCoCk Crashouts ",
       "owner": "oehler56",
-      "power_score": 78,
-      "championship_odds": "+850",
-      "implied_probability": 10.4,
-      "reason": "A 15-13 record, strong 171.54-point current week, and elite core drive momentum, but unavailable starters weaken the immediate lineup."
+      "power_score": 82,
+      "championship_odds": "+725",
+      "implied_probability": 12.3,
+      "reason": "McCaffrey, Amon-Ra and Nabers provide elite upside, while a 15-13 record, 1904.66 points and 135.38 this week support contention."
     },
     {
       "rank": 5,
-      "roster_id": 1,
-      "team": "Chase\u2019n Skattehoes",
-      "owner": "brizzzyy",
-      "power_score": 76,
-      "championship_odds": "+975",
-      "implied_probability": 9.3,
-      "reason": "Bijan Robinson and Ja'Marr Chase anchor substantial upside, while 167.64 current points help offset the even record and middling season scoring."
-    },
-    {
-      "rank": 6,
-      "roster_id": 9,
-      "team": "I didnt hear no bell",
-      "owner": "4Anthony2",
-      "power_score": 73,
-      "championship_odds": "+1175",
-      "implied_probability": 7.9,
-      "reason": "The 15-13 record and 168.8-point current week show momentum, though season scoring and the current starting quarterback choice limit confidence."
-    },
-    {
-      "rank": 7,
       "roster_id": 3,
       "team": "Secret service chat",
       "owner": "Towny7062",
+      "power_score": 78,
+      "championship_odds": "+925",
+      "implied_probability": 9.8,
+      "reason": "A 15-13 record, 1940.94 points and 145.68 this week are encouraging, but Puka Nacua's IR status limits the roster's ceiling."
+    },
+    {
+      "rank": 6,
+      "roster_id": 1,
+      "team": "Chase\u2019n Skattehoes",
+      "owner": "brizzzyy",
+      "power_score": 74,
+      "championship_odds": "+1175",
+      "implied_probability": 7.9,
+      "reason": "Ja'Marr Chase leads a team scoring 136.10 this week, but the 14-14 record and Bijan Robinson's out designation temper championship expectations."
+    },
+    {
+      "rank": 7,
+      "roster_id": 9,
+      "team": "I didnt hear no bell",
+      "owner": "4Anthony2",
       "power_score": 69,
-      "championship_odds": "+1475",
-      "implied_probability": 6.3,
-      "reason": "Solid season scoring and a winning record remain encouraging, but the 110.88 current week and Puka Nacua's IR status reduce the outlook."
+      "championship_odds": "+1575",
+      "implied_probability": 6.0,
+      "reason": "The 15-13 record and 142.42 current score show momentum, but 1850.32 season points and Chase Brown's out designation create concern."
     },
     {
       "rank": 8,
       "roster_id": 10,
       "team": "arupert12",
       "owner": "arupert12",
-      "power_score": 55,
-      "championship_odds": "+3325",
-      "implied_probability": 2.9,
-      "reason": "Josh Allen, Justin Jefferson, and Jonathan Taylor provide major roster strength, but the 10-18 record and modest current week demand a lower ranking."
+      "power_score": 63,
+      "championship_odds": "+2250",
+      "implied_probability": 4.3,
+      "reason": "Josh Allen, Justin Jefferson and Jonathan Taylor preserve major upside, but a 10-18 record and 106.74 this week weigh heavily."
     },
     {
       "rank": 9,
       "roster_id": 5,
       "team": "Chef Boyardee",
       "owner": "Valk474",
-      "power_score": 38,
-      "championship_odds": "+8750",
-      "implied_probability": 1.1,
-      "reason": "Useful receiver depth remains, but a 7-21 record, low scoring, and unavailable Saquon Barkley and Mike Evans sharply constrain the championship outlook."
+      "power_score": 50,
+      "championship_odds": "+4725",
+      "implied_probability": 2.1,
+      "reason": "A strong 144.34 current week offers hope, but the 7-21 record and 1708.54 season points remain substantial obstacles."
     },
     {
       "rank": 10,
       "roster_id": 7,
       "team": "Pukakke",
       "owner": "shmeems",
-      "power_score": 27,
-      "championship_odds": "+9900",
-      "implied_probability": 0.6,
-      "reason": "Promising young talent cannot overcome the league's worst record, lowest total scoring, and a 98.46-point current week."
+      "power_score": 45,
+      "championship_odds": "+6275",
+      "implied_probability": 1.6,
+      "reason": "The league-best 160.50 current score highlights upside, but a 6-22 record and league-low 1573.56 points dominate the late-season outlook."
     }
   ]
 }
