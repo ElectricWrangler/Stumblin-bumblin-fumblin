@@ -1,29 +1,7 @@
 {
   "week": 17,
-  "updatedAt": "2027-01-01T07:21:55.028Z",
+  "updatedAt": "2027-01-02T09:24:35.173Z",
   "games": [
-    {
-      "id": "401873156",
-      "status": "final",
-      "detail": "Final/OT",
-      "network": "Prime Video",
-      "startTime": "2027-01-01T01:15Z",
-      "away": {
-        "name": "Baltimore Ravens",
-        "abbr": "BAL",
-        "record": "5-10-1",
-        "score": 30,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
-      },
-      "home": {
-        "name": "Cincinnati Bengals",
-        "abbr": "CIN",
-        "record": "11-5",
-        "score": 37,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
-      },
-      "note": ""
-    },
     {
       "id": "401873160",
       "status": "scheduled",
@@ -65,6 +43,28 @@
         "record": "3-12",
         "score": 0,
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+      },
+      "note": ""
+    },
+    {
+      "id": "401873156",
+      "status": "final",
+      "detail": "Final/OT",
+      "network": "Prime Video",
+      "startTime": "2027-01-01T01:15Z",
+      "away": {
+        "name": "Baltimore Ravens",
+        "abbr": "BAL",
+        "record": "5-10-1",
+        "score": 30,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+      },
+      "home": {
+        "name": "Cincinnati Bengals",
+        "abbr": "CIN",
+        "record": "11-5",
+        "score": 37,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
       },
       "note": ""
     },
